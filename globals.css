@@ -1,0 +1,13 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  font-family: 'Inter', sans-serif;
+}
+
+.bg-animated {
+  background: linear-gradient(-45deg, #4f46e5, #3b82f6, #60a5fa, #93c5fd);
+  background-size: 400% 400%;
+  animation: gradient-move 8s ease infinite;
+}
